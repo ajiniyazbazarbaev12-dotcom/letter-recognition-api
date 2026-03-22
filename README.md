@@ -59,7 +59,7 @@ Accepts an image file and returns the predicted letter.
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repo-link>
+git clone https://github.com/ajiniyazbazarbaev12-dotcom/letter-recognition-api.git letter_recognition
 cd letter_recognition
 ```
 
@@ -121,9 +121,7 @@ http://localhost:8000/docs
 letter_recognition/
 │
 ├── app/
-│   ├── main.py
-│   ├── schema.py
-│   └── utils.py
+│   └── main.py
 │
 ├── model/
 │   └── model.pkl

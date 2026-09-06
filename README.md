@@ -1,4 +1,4 @@
-#  Letter Recognition API (FastAPI + Docker)
+#  Letter Recognition API 
 
 ##  Project Overview
 
@@ -63,7 +63,7 @@ git clone https://github.com/ajiniyazbazarbaev12-dotcom/letter-recognition-api.g
 cd letter_recognition
 ```
 
-### 2. Create virtual environment (optional but recommended)
+### 2. Create virtual environment 
 
 ```bash
 python -m venv .venv
@@ -132,20 +132,6 @@ letter_recognition/
 └── .gitignore
 ```
 
----
-
-##  Deployment
-
-The model can be deployed on cloud platforms such as:
-
-* DigitalOcean
-* Render
-* Railway
-
-(Deployment link will be added here)
-
----
-
 ##  Conclusion
 
 This project demonstrates a complete Machine Learning deployment pipeline, including:
@@ -153,6 +139,5 @@ This project demonstrates a complete Machine Learning deployment pipeline, inclu
 * Model training
 * API development with FastAPI
 * Containerization using Docker
-* Preparation for cloud deployment
 
 It highlights how machine learning models can be integrated into real-world applications through APIs.
